@@ -1,12 +1,111 @@
 {
   "entries": {
-    "1433": {
-      "benefit": "2027年1月末基準分から、100株以上でQUOカード5,000円分を追加。500株以上の既存のプレミアム優待倶楽部も継続。",
+    "1430": {
+      "benefit": "100〜499株でQUOカード1,000円分。500株以上は株数と保有年数に応じて増額。",
       "checkedOn": "2026-12-13",
-      "holding": "QUOカードの継続保有条件は公表資料に記載なし",
+      "holding": "保有年数により一部増額",
+      "recordMonths": "11",
+      "shares": "100",
+      "sourceUrl": "https://www.1st-corp.com/ir/stock/shareholder-benefits/",
+      "status": "has_benefit"
+    },
+    "1433": {
+      "benefit": "2027年1月末基準分から100株以上にQUOカード5,000円分を追加。500株以上の既存のポイント優待も継続。",
+      "checkedOn": "2026-12-13",
+      "holding": "追加QUOカードに継続保有要件の記載なし",
       "recordMonths": "1",
       "shares": "100",
       "sourceUrl": "https://www.release.tdnet.info/inbs/140120261211595151.pdf",
+      "status": "has_benefit"
+    },
+    "1446": {
+      "benefit": "QUOカード。200〜1,999株は3,000円分、2,000〜5,999株は4,000円分、6,000株以上は5,000円分。",
+      "checkedOn": "2026-12-13",
+      "holding": "継続保有要件の記載なし",
+      "recordMonths": "3",
+      "shares": "200",
+      "sourceUrl": "https://www.candeal.co.jp/ir/shareholders/",
+      "status": "has_benefit"
+    },
+    "1605": {
+      "benefit": "保有株数と継続保有年数に応じたオリジナルQUOカード。毎年3月下旬ごろ発送。",
+      "checkedOn": "2026-12-13",
+      "holding": "同一株主番号で400株以上を1年以上継続保有",
+      "recordMonths": "12",
+      "shares": "400",
+      "sourceUrl": "https://www.inpex.com/ir/shareholder/benefits.html",
+      "status": "has_benefit"
+    },
+    "1867": {
+      "benefit": "QUOカード。100〜199株は500円分（1年以上で1,000円分）、200〜999株は1,000円分（同2,000円分）、1,000株以上は2,000円分（同3,000円分）。",
+      "checkedOn": "2026-12-13",
+      "holding": "1年以上で増額。同一番号で100株以上を連続3回以上記録",
+      "recordMonths": "9",
+      "shares": "100",
+      "sourceUrl": "https://www.uekigumi.co.jp/ir/priority/",
+      "status": "has_benefit"
+    },
+    "1879": {
+      "benefit": "株主優待を新設。首都圏の対象地域で修繕・改修工事（税抜500万円以上）や室内リフォーム（税抜100万円以上）が3%引き。分譲マンション売却の仲介手数料は10%引き。発表時の利用予定期間は2027年1月5日〜12月30日。",
+      "checkedOn": "2026-12-13",
+      "holding": "導入発表に継続保有要件の記載なし",
+      "recordMonths": "9",
+      "shares": "100",
+      "sourceUrl": "https://www.shinnihon-c.co.jp/common/img/ir/news/2026/20260529_02.pdf",
+      "status": "has_benefit"
+    },
+    "1899": {
+      "benefit": "200株以上で金券2,000円分。1年以上継続保有なら5,000円分。2026年7月の株式分割後の基準。",
+      "checkedOn": "2026-12-13",
+      "holding": "1年以上継続保有で増額（株主名簿に3回以上）",
+      "recordMonths": "12",
+      "shares": "200",
+      "sourceUrl": "https://www.fkd.co.jp/ir/stock/",
+      "status": "has_benefit"
+    },
+    "189A": {
+      "benefit": "2026年11月末分はデジタルギフト通常7,000円分。2026年5月末と11月末に同一番号で各300株以上の場合は14,000円分。2027年5月末以降は年2回、各基準日の対象株主数により金額が変動。",
+      "checkedOn": "2026-12-13",
+      "holding": "2027年5月末基準分以降は継続保有要件なし",
+      "recordMonths": "5|11",
+      "shares": "300",
+      "sourceUrl": "https://www.release.tdnet.info/inbs/140120261209593619.pdf",
+      "status": "has_benefit"
+    },
+    "2186": {
+      "benefit": "QUOカード。100〜999株は500円分、1,000株以上は2,000円分（3年以上継続保有で4,000円分）。",
+      "checkedOn": "2026-12-13",
+      "holding": "1,000株以上を3年以上継続保有すると増額",
+      "recordMonths": "8",
+      "shares": "100",
+      "sourceUrl": "https://www.sobal.co.jp/ir/kabu/kabu_yutai/",
+      "status": "has_benefit"
+    },
+    "2425": {
+      "benefit": "QUOカード1,000円分。",
+      "checkedOn": "2026-12-13",
+      "holding": "継続保有要件の記載なし",
+      "recordMonths": "3",
+      "shares": "100",
+      "sourceUrl": "https://www.care.co.jp/ir/individual/benefits",
+      "status": "has_benefit"
+    },
+    "245A": {
+      "benefit": "電子食事券を年2回。1回あたり100〜299株で2,000円相当、300〜499株で6,000円相当、500株以上で10,000円相当。",
+      "checkedOn": "2026-12-13",
+      "holding": "半年以上。同一株主番号で連続2回以上",
+      "recordMonths": "2|8",
+      "shares": "100",
+      "sourceUrl": "https://ingsinc.co.jp/ir/benefits",
+      "status": "has_benefit"
+    },
+    "3038": {
+      "benefit": "株数と保有年数に応じて、Gyomucaカード・グループ商品詰め合わせ・寄付から選択。商品詰め合わせは100〜999株で1,000円相当（3年以上で3,000円相当）。",
+      "checkedOn": "2026-12-13",
+      "holding": "同一株主番号で連続7回以上（3年以上）の場合は増額",
+      "recordMonths": "10",
+      "shares": "100",
+      "sourceUrl": "https://www.kobebussan.co.jp/ir/shareholder.php",
       "status": "has_benefit"
     }
   }
