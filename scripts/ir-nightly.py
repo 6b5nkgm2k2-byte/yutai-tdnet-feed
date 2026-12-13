@@ -118,6 +118,9 @@ def inspect(candidate, disclosure):
                                  if "この企業の公式ホームページ" in title), "")
         except (OSError, ValueError):
             pass
+    if not seed and not disclosure:
+        output["注記"] = "公式URL未特定。企業名・証券コードから公式IRを探してください。"
+        return output
     pending = [(1, seed)] if seed else []
     if seed and urlsplit(seed).path in ("", "/"):
         pending.append((3, urljoin(seed, "/ir/")))
@@ -164,6 +167,7 @@ def main():
     parser.add_argument("--state", type=Path, required=True)
     parser.add_argument("--reports", type=Path, required=True)
     parser.add_argument("--limit", type=int, choices=range(1, 51), default=50)
+    parser.add_argument("--initial", action="store_true", help="Once-through inventory of the full universe")
     args = parser.parse_args()
     state, reports = args.state.resolve(), args.reports.resolve()
     state.mkdir(parents=True, exist_ok=True)
@@ -171,10 +175,10 @@ def main():
 
     with (state / ".lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
-        run_batch(state, reports, args.limit)
+        run_batch(state, reports, args.limit, args.initial)
 
 
-def run_batch(state, reports, limit):
+def run_batch(state, reports, limit, initial):
     progress = state / "research-progress.json"
     recorded = json.loads(progress.read_text()) if progress.exists() else {}
     snapshot = state / "tdnet.json"
@@ -188,10 +192,41 @@ def run_batch(state, reports, limit):
     tdnet = {entry["code"]: entry["url"] for entry in reversed(feed["entries"])}
     verified = {row["code"] for row in read_csv(ROOT / "benefits-ir-starter.csv")}
     today = datetime.now(ZoneInfo("Asia/Tokyo")).date().isoformat()
-    remaining = limit - sum(item["date"] == today for item in recorded.values())
-    queue = [row for row in read_csv(ROOT / "ir-queue.csv") if row["code"] not in verified | recorded.keys()]
-    queue.sort(key=lambda row: row["code"] not in tdnet)
-    picked = queue[:max(0, remaining)]
+    universe = read_csv(ROOT / "ir-universe.csv")
+    if initial:
+        queue = [row for row in universe if row["code"] not in recorded]
+    else:
+        remaining = limit - sum(item["date"] == today for item in recorded.values())
+        queue = [
+            row for row in universe
+            if recorded.get(row["code"], {}).get("date") != today
+            and (row["official_hint"] or row["directory_url"] or row["code"] in tdnet)
+        ]
+        queue.sort(key=lambda row: (
+            recorded.get(row["code"], {}).get("date", ""),
+            row["code"] not in tdnet,
+        ))
+        queue = queue[:max(0, remaining)]
+
+    baseline = state / "ir-baseline.json"
+    if not baseline.exists():
+        shutil.copyfile(ROOT / "ir-baseline.seed.json", baseline)
+    print(f"今回の対象 {len(queue)}銘柄", flush=True)
+    for start in range(0, len(queue), limit):
+        picked = queue[start:start + limit]
+        comparison = reports / (f"ir-changes-{picked[0]['code']}.csv" if initial else "ir-changes.csv")
+        process_batch(picked, verified, tdnet, recorded, reports, baseline, snapshot, comparison, today)
+        temporary = progress.with_suffix(".tmp")
+        temporary.write_text(json.dumps(recorded, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        temporary.replace(progress)
+        print(f"今回の進捗 {start + len(picked)}/{len(queue)}銘柄", flush=True)
+    if fetch_status:
+        print("TDnetの取得に失敗したため、保存済みの一覧を使いました。")
+    if not queue:
+        print("今回の処理対象はありません。")
+
+
+def process_batch(picked, verified, tdnet, recorded, reports, baseline, snapshot, comparison, today):
     with ThreadPoolExecutor(max_workers=6) as pool:
         drafts = list(pool.map(lambda row: inspect(row, tdnet.get(row["code"])), picked))
 
@@ -199,30 +234,21 @@ def run_batch(state, reports, limit):
     report = reports / "ir-drafts.csv"
     prior = read_csv(report) if report.exists() else []
     new_codes = {row["証券コード"] for row in drafts}
-    with report.open("w", encoding="utf-8-sig", newline="") as stream:
+    temporary = report.with_suffix(".tmp")
+    with temporary.open("w", encoding="utf-8-sig", newline="") as stream:
         output = csv.DictWriter(stream, fieldnames=fields)
         output.writeheader()
         output.writerows([row for row in prior if row["証券コード"] not in new_codes] + drafts)
-    for row in drafts:
-        recorded[row["証券コード"]] = {
-            "date": today, "status": row["結果"], "source": row["出典候補"],
-        }
-    temporary = progress.with_suffix(".tmp")
-    temporary.write_text(json.dumps(recorded, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    temporary.replace(progress)
-
-    baseline = state / "ir-baseline.json"
-    seed = ROOT / "ir-baseline.seed.json"
-    if not baseline.exists() and seed.exists():
-        shutil.copyfile(seed, baseline)
+    temporary.replace(report)
     subprocess.run([
         sys.executable, "-B", str(ROOT / "scripts/ir-changes.py"),
-        "--baseline", str(baseline), "--report", str(reports / "ir-changes.csv"), "--tdnet", str(snapshot),
+        "--baseline", str(baseline), "--report", str(comparison), "--tdnet", str(snapshot),
+        "--codes", *(row["code"] for row in picked if row["code"] in verified),
     ], check=True)
-    print(f"新規調査 {len(drafts)}銘柄・下書き {sum(row['結果'] == '下書き・原文確認待ち' for row in drafts)}銘柄")
-    if fetch_status:
-        print("TDnetの取得に失敗したため、前回分で差分を確認しました。")
-    print(f"未処理の候補 {len(queue) - len(picked)}銘柄")
+    for row in drafts:
+        recorded[row["証券コード"]] = {
+            "date": today, "status": row["結果"],
+        }
 
 
 if __name__ == "__main__":

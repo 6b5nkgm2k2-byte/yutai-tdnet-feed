@@ -87,6 +87,7 @@ def main():
     parser.add_argument("--report", type=Path, required=True)
     parser.add_argument("--tdnet", type=Path, help="Snapshot from tdnet-review.py --snapshot")
     parser.add_argument("--accept", action="append", default=[], metavar="CODE", help="Replace baseline for a manually verified change")
+    parser.add_argument("--codes", nargs="*", help="Compare only these security codes")
     args = parser.parse_args()
     baseline = json.loads(args.baseline.read_text()) if args.baseline.exists() else {}
     reviewed_at = datetime.now(ZoneInfo("Asia/Tokyo")).isoformat(timespec="seconds")
@@ -94,11 +95,14 @@ def main():
         rows = list(csv.DictReader(source))
     reviewed_links = {row["sourceUrl"] for row in rows}
     reviewed_links.update(json.loads((ROOT / "web/tdnet-reviews.json").read_text()))
+    codes = set(args.codes) if args.codes is not None else None
+    if codes is not None:
+        rows = [row for row in rows if row["code"] in codes]
     events = []
     if args.tdnet:
         snapshot = json.loads(args.tdnet.read_text())
         for entry in snapshot["entries"]:
-            if entry["url"] not in reviewed_links:
+            if entry["url"] not in reviewed_links and (codes is None or entry["code"] in codes):
                 events.append([entry["code"], entry["name"], "TDnet未確認", entry["url"], entry["title"]])
     updated = baseline.copy()
     accepted = set(args.accept)

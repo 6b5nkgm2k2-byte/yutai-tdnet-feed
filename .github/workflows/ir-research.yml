@@ -33,10 +33,11 @@ jobs:
         with:
           name: ir-review-reports
           path: ir-reports/*.csv
-          if-no-files-found: error
+          if-no-files-found: ignore
           retention-days: 14
       - name: Record progress and source fingerprints
         run: |
+          if [[ ! -f ir-state/research-progress.json ]]; then exit 0; fi
           git add -- ir-state/research-progress.json ir-state/ir-baseline.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
