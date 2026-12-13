@@ -1,0 +1,57 @@
+name: Refresh TDnet disclosures
+
+on:
+  schedule:
+    # 10:00 UTC is 19:00 in Japan.
+    - cron: '0 10 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tdnet-snapshot
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Download and validate the official TDnet listing
+        run: |
+          python3 -B scripts/tdnet-review.py --snapshot tdnet.json
+          python3 - <<'PY'
+          import datetime
+          import json
+          import re
+          from pathlib import Path
+          data = json.loads(Path("tdnet.json").read_text())
+          dates = data["dates"]
+          assert dates == sorted(set(dates), reverse=True) and dates
+          assert all(datetime.date.fromisoformat(day).isoformat() == day for day in dates)
+          assert datetime.datetime.fromisoformat(data["updatedAt"]).tzinfo
+          entries = data["entries"]
+          assert len({row["url"] for row in entries}) == len(entries)
+          assert all(
+              row["display_date"] in dates
+              and re.fullmatch(r"[A-Z0-9]{4}", row["code"])
+              and "株主優待" in row["title"]
+              and re.fullmatch(r"https://www\.release\.tdnet\.info/inbs/[0-9]+\.pdf", row["url"])
+              for row in entries
+          )
+          PY
+      - name: Publish updated JSON
+        run: |
+          if git diff --quiet -- tdnet.json; then
+            echo 'No disclosure changes'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- tdnet.json
+          git commit -m 'Refresh official TDnet disclosures'
+          git push
