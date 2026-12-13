@@ -1,0 +1,45 @@
+name: Research 50 shareholder benefits
+
+on:
+  schedule:
+    - cron: '0 10 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tdnet-snapshot
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Install document parsers
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y python3-lxml poppler-utils
+      - name: Select, research, and compare
+        run: |
+          set -o pipefail
+          /usr/bin/python3 -B scripts/ir-nightly.py --state ir-state --reports ir-reports             | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Save reports for human verification
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ir-review-reports
+          path: ir-reports/*.csv
+          if-no-files-found: error
+          retention-days: 14
+      - name: Record progress and source fingerprints
+        run: |
+          git add -- ir-state/research-progress.json ir-state/ir-baseline.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Record official IR research progress'
+          git push
