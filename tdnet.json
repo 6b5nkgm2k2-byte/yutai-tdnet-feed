@@ -1,12 +1,131 @@
 {
   "dates": [
+    "2026-12-14",
     "2026-12-13",
     "2026-12-12",
     "2026-12-11",
-    "2026-12-10",
-    "2026-12-09"
+    "2026-12-10"
   ],
   "entries": [
+    {
+      "display_date": "2026-12-14",
+      "code": "6200",
+      "name": "インソース",
+      "title": "株主優待制度の実施に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261214596392.pdf"
+    },
+    {
+      "display_date": "2026-12-14",
+      "code": "3633",
+      "name": "ＧＭＯペパボ",
+      "title": "株主優待の拡充に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261214596145.pdf"
+    },
+    {
+      "display_date": "2026-12-14",
+      "code": "3695",
+      "name": "Ｇ－ＧＭＯ－ＰＰ",
+      "title": "株主優待制度の拡充に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261211595479.pdf"
+    },
+    {
+      "display_date": "2026-12-14",
+      "code": "415A",
+      "name": "Ｇ－ＧＭＯＴＥ－ＨＤ",
+      "title": "株主優待の拡充に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261214596102.pdf"
+    },
+    {
+      "display_date": "2026-12-14",
+      "code": "5975",
+      "name": "東プレ",
+      "title": "株主優待制度の再導入に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261211595570.pdf"
+    },
+    {
+      "display_date": "2026-12-14",
+      "code": "3788",
+      "name": "ＧＭＯＧＳＨＤ",
+      "title": "株主優待の拡充に関するお知らせ（グループ商材を新たにご契約・ご利用いただいた場合に、ポイントを付与する優待を新設）",
+      "url": "https://www.release.tdnet.info/inbs/140120261214596218.pdf"
+    },
+    {
+      "display_date": "2026-12-14",
+      "code": "410A",
+      "name": "Ｇ－ＧＭＯコマース",
+      "title": "株主優待の拡充に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261214596006.pdf"
+    },
+    {
+      "display_date": "2026-12-14",
+      "code": "4784",
+      "name": "ＧＭＯインターネット",
+      "title": "株主優待の拡充に関するお知らせ（グループ商材を新たにご契約・ご利用いただいた場合に、ポイントを付与する優待を新設）",
+      "url": "https://www.release.tdnet.info/inbs/140120261214595909.pdf"
+    },
+    {
+      "display_date": "2026-12-14",
+      "code": "5250",
+      "name": "ＧＭＯプライム",
+      "title": "株主優待制度の導入に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261214596132.pdf"
+    },
+    {
+      "display_date": "2026-12-14",
+      "code": "6180",
+      "name": "Ｇ－ＧＭＯメディア",
+      "title": "株主優待の拡充に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261214596214.pdf"
+    },
+    {
+      "display_date": "2026-12-14",
+      "code": "7177",
+      "name": "ＧＭＯＦＨＤ",
+      "title": "株主優待の実施及び拡充に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261214596200.pdf"
+    },
+    {
+      "display_date": "2026-12-14",
+      "code": "9449",
+      "name": "ＧＭＯ",
+      "title": "株主優待の拡充に関するお知らせ （グループ商材を新たにご契約・ご利用いただいた場合に、ポイントを付与する優待を新設）",
+      "url": "https://www.release.tdnet.info/inbs/140120261214596074.pdf"
+    },
+    {
+      "display_date": "2026-12-14",
+      "code": "4014",
+      "name": "Ｇ－カラダノート",
+      "title": "株主優待還元額の決定に関するお知らせ～2027年１月末基準日も前回同額の15,000千円に決定～",
+      "url": "https://www.release.tdnet.info/inbs/140120261214595981.pdf"
+    },
+    {
+      "display_date": "2026-12-14",
+      "code": "7614",
+      "name": "オーエムツー",
+      "title": "株主優待制度の拡充に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261214596103.pdf"
+    },
+    {
+      "display_date": "2026-12-14",
+      "code": "7886",
+      "name": "ヤマトモビＭｆｇ",
+      "title": "創業90周年記念 特別株主優待実施に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261214595830.pdf"
+    },
+    {
+      "display_date": "2026-12-14",
+      "code": "6547",
+      "name": "グリーンズ",
+      "title": "株主優待制度の変更に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261209593812.pdf"
+    },
+    {
+      "display_date": "2026-12-14",
+      "code": "4705",
+      "name": "クリップ",
+      "title": "株主優待制度の導入に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261212595636.pdf"
+    },
     {
       "display_date": "2026-12-11",
       "code": "5216",
@@ -76,14 +195,7 @@
       "name": "Ｇ－モイ",
       "title": "株主優待制度の拡充（長期保有特典の新設）に関するお知らせ",
       "url": "https://www.release.tdnet.info/inbs/140120261210594428.pdf"
-    },
-    {
-      "display_date": "2026-12-09",
-      "code": "4387",
-      "name": "Ｇ－ＺＵＵ",
-      "title": "（訂正）「株主優待制度廃止に関するお知らせ」の一部訂正について",
-      "url": "https://www.release.tdnet.info/inbs/140120261209593994.pdf"
     }
   ],
-  "updatedAt": "2026-12-13T19:46:34+09:00"
+  "updatedAt": "2026-12-14T20:45:16+09:00"
 }
