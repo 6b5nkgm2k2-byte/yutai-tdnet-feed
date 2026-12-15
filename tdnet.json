@@ -1,12 +1,54 @@
 {
   "dates": [
+    "2026-12-15",
     "2026-12-14",
     "2026-12-13",
     "2026-12-12",
-    "2026-12-11",
-    "2026-12-10"
+    "2026-12-11"
   ],
   "entries": [
+    {
+      "display_date": "2026-12-15",
+      "code": "4445",
+      "name": "Ｇ－リビンＴ",
+      "title": "新領域「住生活リアル事業」参入記念株主優待実施に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261215597299.pdf"
+    },
+    {
+      "display_date": "2026-12-15",
+      "code": "3169",
+      "name": "ミサワ",
+      "title": "株主優待制度の優待内容に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261215597078.pdf"
+    },
+    {
+      "display_date": "2026-12-15",
+      "code": "4766",
+      "name": "ピーエイ",
+      "title": "株主優待の内容決定に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261215596787.pdf"
+    },
+    {
+      "display_date": "2026-12-15",
+      "code": "3054",
+      "name": "ハイパー",
+      "title": "株主優待の内容決定に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261207592466.pdf"
+    },
+    {
+      "display_date": "2026-12-15",
+      "code": "7073",
+      "name": "Ｇ－ジェイック",
+      "title": "株主優待制度の変更（拡充）に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261214596389.pdf"
+    },
+    {
+      "display_date": "2026-12-15",
+      "code": "4746",
+      "name": "東計電算",
+      "title": "業績予想の修正、配当予想の修正並びに株主優待制度廃止のお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261215597046.pdf"
+    },
     {
       "display_date": "2026-12-14",
       "code": "6200",
@@ -160,42 +202,7 @@
       "name": "ベステラ",
       "title": "株主優待制度の追加・拡充に関するお知らせ",
       "url": "https://www.release.tdnet.info/inbs/140120261211595151.pdf"
-    },
-    {
-      "display_date": "2026-12-10",
-      "code": "9031",
-      "name": "西鉄",
-      "title": "株主優待制度の変更（拡充および電子化）に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261209593852.pdf"
-    },
-    {
-      "display_date": "2026-12-10",
-      "code": "9632",
-      "name": "スバル興",
-      "title": "2027年１月期の期末配当予想の修正（無配）及び株主優待制度の廃止に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261210594170.pdf"
-    },
-    {
-      "display_date": "2026-12-10",
-      "code": "189A",
-      "name": "Ｇ－Ｄ＆Ｍカンパニー",
-      "title": "2026年11月末日基準の株主優待相当額の確定に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261209593619.pdf"
-    },
-    {
-      "display_date": "2026-12-10",
-      "code": "3246",
-      "name": "コーセーアールイー",
-      "title": "株主優待の電子化に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261207592526.pdf"
-    },
-    {
-      "display_date": "2026-12-10",
-      "code": "5031",
-      "name": "Ｇ－モイ",
-      "title": "株主優待制度の拡充（長期保有特典の新設）に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261210594428.pdf"
     }
   ],
-  "updatedAt": "2026-12-14T20:45:16+09:00"
+  "updatedAt": "2026-12-15T20:27:52+09:00"
 }
