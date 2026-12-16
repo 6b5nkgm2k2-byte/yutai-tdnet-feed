@@ -1,12 +1,54 @@
 {
   "dates": [
+    "2026-12-16",
     "2026-12-15",
     "2026-12-14",
     "2026-12-13",
-    "2026-12-12",
-    "2026-12-11"
+    "2026-12-12"
   ],
   "entries": [
+    {
+      "display_date": "2026-12-16",
+      "code": "9272",
+      "name": "Ｇ－ブティックス",
+      "title": "株主優待制度の新設に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261216597603.pdf"
+    },
+    {
+      "display_date": "2026-12-16",
+      "code": "9413",
+      "name": "テレ東ＨＤ",
+      "title": "株主優待制度の一部変更に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261216597706.pdf"
+    },
+    {
+      "display_date": "2026-12-16",
+      "code": "143A",
+      "name": "Ｇ－イシン",
+      "title": "株主還元方針（DOE）の策定、配当予想の修正（初配当・記念配当）及び株主優待制度の導入に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261215596621.pdf"
+    },
+    {
+      "display_date": "2026-12-16",
+      "code": "143A",
+      "name": "Ｇ－イシン",
+      "title": "株主還元方針（DOE）の策定、配当予想の修正（初配当・記念配当）及び株主優待制度の導入に関する補足説明資料",
+      "url": "https://www.release.tdnet.info/inbs/140120261215596635.pdf"
+    },
+    {
+      "display_date": "2026-12-16",
+      "code": "5616",
+      "name": "Ｇ－雨風太陽",
+      "title": "株主優待制度の一部変更に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261216597496.pdf"
+    },
+    {
+      "display_date": "2026-12-16",
+      "code": "373A",
+      "name": "Ｇ－リップス",
+      "title": "株主優待クーポンの利用再開および今後の対応に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261216597431.pdf"
+    },
     {
       "display_date": "2026-12-15",
       "code": "4445",
@@ -167,42 +209,7 @@
       "name": "クリップ",
       "title": "株主優待制度の導入に関するお知らせ",
       "url": "https://www.release.tdnet.info/inbs/140120261212595636.pdf"
-    },
-    {
-      "display_date": "2026-12-11",
-      "code": "5216",
-      "name": "倉元",
-      "title": "株主優待制度の廃止に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261211594964.pdf"
-    },
-    {
-      "display_date": "2026-12-11",
-      "code": "4755",
-      "name": "楽天グループ",
-      "title": "第30期 株主優待制度に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261211595147.pdf"
-    },
-    {
-      "display_date": "2026-12-11",
-      "code": "4979",
-      "name": "ＯＡＴアグリオ",
-      "title": "株主優待制度の一部変更（拡充）に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261209593758.pdf"
-    },
-    {
-      "display_date": "2026-12-11",
-      "code": "391A",
-      "name": "山忠",
-      "title": "株主優待制度の内容決定に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261210594806.pdf"
-    },
-    {
-      "display_date": "2026-12-11",
-      "code": "1433",
-      "name": "ベステラ",
-      "title": "株主優待制度の追加・拡充に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261211595151.pdf"
     }
   ],
-  "updatedAt": "2026-12-15T20:27:52+09:00"
+  "updatedAt": "2026-12-16T19:38:22+09:00"
 }
