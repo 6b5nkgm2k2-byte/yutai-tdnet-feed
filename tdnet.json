@@ -1,12 +1,61 @@
 {
   "dates": [
+    "2026-12-17",
     "2026-12-16",
     "2026-12-15",
     "2026-12-14",
-    "2026-12-13",
-    "2026-12-12"
+    "2026-12-13"
   ],
   "entries": [
+    {
+      "display_date": "2026-12-17",
+      "code": "2597",
+      "name": "ユニカフェ",
+      "title": "株主優待に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261216597893.pdf"
+    },
+    {
+      "display_date": "2026-12-17",
+      "code": "9706",
+      "name": "日空ビル",
+      "title": "株主優待「株主ご優待券」ご利用店舗拡大に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598297.pdf"
+    },
+    {
+      "display_date": "2026-12-17",
+      "code": "9706",
+      "name": "日空ビル",
+      "title": "株主優待制度の拡充及び株式分割後の新たな株主優待制度に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598299.pdf"
+    },
+    {
+      "display_date": "2026-12-17",
+      "code": "9625",
+      "name": "セレスポ",
+      "title": "創立50周年記念株主優待に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261214596327.pdf"
+    },
+    {
+      "display_date": "2026-12-17",
+      "code": "3904",
+      "name": "Ｇ－カヤック",
+      "title": "第22期株主優待制度に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598316.pdf"
+    },
+    {
+      "display_date": "2026-12-17",
+      "code": "7438",
+      "name": "コンドーテック",
+      "title": "株主優待制度の変更（拡充）に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598224.pdf"
+    },
+    {
+      "display_date": "2026-12-17",
+      "code": "3634",
+      "name": "ソケッツ",
+      "title": "重複上場記念株主優待実施に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261209593635.pdf"
+    },
     {
       "display_date": "2026-12-16",
       "code": "9272",
@@ -211,5 +260,5 @@
       "url": "https://www.release.tdnet.info/inbs/140120261212595636.pdf"
     }
   ],
-  "updatedAt": "2026-12-16T19:38:22+09:00"
+  "updatedAt": "2026-12-17T19:30:36+09:00"
 }
