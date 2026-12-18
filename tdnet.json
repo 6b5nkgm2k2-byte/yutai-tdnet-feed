@@ -1,12 +1,61 @@
 {
   "dates": [
+    "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-15",
-    "2026-12-14",
-    "2026-12-13"
+    "2026-12-14"
   ],
   "entries": [
+    {
+      "display_date": "2026-12-18",
+      "code": "4299",
+      "name": "ハイマックス",
+      "title": "株主優待制度の一部変更（優待品目の変更）に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261216597710.pdf"
+    },
+    {
+      "display_date": "2026-12-18",
+      "code": "1435",
+      "name": "ｒｏｂｏｔ　ｈｏｍｅ",
+      "title": "株主優待制度の新設に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598625.pdf"
+    },
+    {
+      "display_date": "2026-12-18",
+      "code": "2454",
+      "name": "オールアバウト",
+      "title": "株主優待制度の変更に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598828.pdf"
+    },
+    {
+      "display_date": "2026-12-18",
+      "code": "7337",
+      "name": "ひろぎんＨＤ",
+      "title": "株主優待制度における「ひろしま美術館招待券」進呈の一時休止について",
+      "url": "https://www.release.tdnet.info/inbs/140120261218599136.pdf"
+    },
+    {
+      "display_date": "2026-12-18",
+      "code": "220A",
+      "name": "ファベル",
+      "title": "株主優待（デジタルギフト）の受取先決定に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598285.pdf"
+    },
+    {
+      "display_date": "2026-12-18",
+      "code": "3231",
+      "name": "野村不ＨＤ",
+      "title": "株主優待制度の新設に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261218599344.pdf"
+    },
+    {
+      "display_date": "2026-12-18",
+      "code": "6573",
+      "name": "Ｇ－ＣＲＡＶＩＡ",
+      "title": "（開示事項の経過）2026年12月31日基準日の株主優待制度の見送りに関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598863.pdf"
+    },
     {
       "display_date": "2026-12-17",
       "code": "2597",
@@ -260,5 +309,5 @@
       "url": "https://www.release.tdnet.info/inbs/140120261212595636.pdf"
     }
   ],
-  "updatedAt": "2026-12-17T19:30:36+09:00"
+  "updatedAt": "2026-12-18T19:32:15+09:00"
 }
