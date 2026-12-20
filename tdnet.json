@@ -1,10 +1,10 @@
 {
   "dates": [
+    "2026-12-20",
     "2026-12-19",
     "2026-12-18",
     "2026-12-17",
-    "2026-12-16",
-    "2026-12-15"
+    "2026-12-16"
   ],
   "entries": [
     {
@@ -146,49 +146,7 @@
       "name": "Ｇ－リップス",
       "title": "株主優待クーポンの利用再開および今後の対応に関するお知らせ",
       "url": "https://www.release.tdnet.info/inbs/140120261216597431.pdf"
-    },
-    {
-      "display_date": "2026-12-15",
-      "code": "4445",
-      "name": "Ｇ－リビンＴ",
-      "title": "新領域「住生活リアル事業」参入記念株主優待実施に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261215597299.pdf"
-    },
-    {
-      "display_date": "2026-12-15",
-      "code": "3169",
-      "name": "ミサワ",
-      "title": "株主優待制度の優待内容に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261215597078.pdf"
-    },
-    {
-      "display_date": "2026-12-15",
-      "code": "4766",
-      "name": "ピーエイ",
-      "title": "株主優待の内容決定に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261215596787.pdf"
-    },
-    {
-      "display_date": "2026-12-15",
-      "code": "3054",
-      "name": "ハイパー",
-      "title": "株主優待の内容決定に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261207592466.pdf"
-    },
-    {
-      "display_date": "2026-12-15",
-      "code": "7073",
-      "name": "Ｇ－ジェイック",
-      "title": "株主優待制度の変更（拡充）に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261214596389.pdf"
-    },
-    {
-      "display_date": "2026-12-15",
-      "code": "4746",
-      "name": "東計電算",
-      "title": "業績予想の修正、配当予想の修正並びに株主優待制度廃止のお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261215597046.pdf"
     }
   ],
-  "updatedAt": "2026-12-19T19:21:13+09:00"
+  "updatedAt": "2026-12-20T19:22:48+09:00"
 }
