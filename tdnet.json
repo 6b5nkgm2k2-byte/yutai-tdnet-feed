@@ -1,12 +1,26 @@
 {
   "dates": [
+    "2026-12-22",
     "2026-12-21",
     "2026-12-20",
     "2026-12-19",
-    "2026-12-18",
-    "2026-12-17"
+    "2026-12-18"
   ],
   "entries": [
+    {
+      "display_date": "2026-12-22",
+      "code": "3174",
+      "name": "ハピネス＆Ｄ",
+      "title": "株主優待制度の継続及び当社オリジナル優待品に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261222500865.pdf"
+    },
+    {
+      "display_date": "2026-12-22",
+      "code": "2418",
+      "name": "ツカダグローバルＨＤ",
+      "title": "株主優待制度の一部変更（拡充） に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261222500763.pdf"
+    },
     {
       "display_date": "2026-12-21",
       "code": "3758",
@@ -62,56 +76,7 @@
       "name": "Ｇ－ＣＲＡＶＩＡ",
       "title": "（開示事項の経過）2026年12月31日基準日の株主優待制度の見送りに関するお知らせ",
       "url": "https://www.release.tdnet.info/inbs/140120261217598863.pdf"
-    },
-    {
-      "display_date": "2026-12-17",
-      "code": "2597",
-      "name": "ユニカフェ",
-      "title": "株主優待に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597893.pdf"
-    },
-    {
-      "display_date": "2026-12-17",
-      "code": "9706",
-      "name": "日空ビル",
-      "title": "株主優待「株主ご優待券」ご利用店舗拡大に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261217598297.pdf"
-    },
-    {
-      "display_date": "2026-12-17",
-      "code": "9706",
-      "name": "日空ビル",
-      "title": "株主優待制度の拡充及び株式分割後の新たな株主優待制度に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261217598299.pdf"
-    },
-    {
-      "display_date": "2026-12-17",
-      "code": "9625",
-      "name": "セレスポ",
-      "title": "創立50周年記念株主優待に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261214596327.pdf"
-    },
-    {
-      "display_date": "2026-12-17",
-      "code": "3904",
-      "name": "Ｇ－カヤック",
-      "title": "第22期株主優待制度に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261217598316.pdf"
-    },
-    {
-      "display_date": "2026-12-17",
-      "code": "7438",
-      "name": "コンドーテック",
-      "title": "株主優待制度の変更（拡充）に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261217598224.pdf"
-    },
-    {
-      "display_date": "2026-12-17",
-      "code": "3634",
-      "name": "ソケッツ",
-      "title": "重複上場記念株主優待実施に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261209593635.pdf"
     }
   ],
-  "updatedAt": "2026-12-21T19:41:56+09:00"
+  "updatedAt": "2026-12-22T19:36:48+09:00"
 }
