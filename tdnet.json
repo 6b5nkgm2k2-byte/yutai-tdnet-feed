@@ -1,12 +1,61 @@
 {
   "dates": [
+    "2026-12-25",
     "2026-12-24",
     "2026-12-23",
     "2026-12-22",
-    "2026-12-21",
-    "2026-12-20"
+    "2026-12-21"
   ],
   "entries": [
+    {
+      "display_date": "2026-12-25",
+      "code": "7044",
+      "name": "ピアラ",
+      "title": "株主優待制度の継続に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261225504123.pdf"
+    },
+    {
+      "display_date": "2026-12-25",
+      "code": "3667",
+      "name": "ｅｎｉｓｈ",
+      "title": "アクティブ・トレジャリー事業の終了、第24回新株予約権に係る資金使途の変更及び株主優待に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261225504001.pdf"
+    },
+    {
+      "display_date": "2026-12-25",
+      "code": "3135",
+      "name": "マーケットエンター",
+      "title": "株主優待品の内容変更（利用範囲の拡大）に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261225503240.pdf"
+    },
+    {
+      "display_date": "2026-12-25",
+      "code": "6630",
+      "name": "ヤーマン",
+      "title": "通期連結業績予想の修正（上方修正）及び 株主優待制度の変更の趣旨に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261224503155.pdf"
+    },
+    {
+      "display_date": "2026-12-25",
+      "code": "7818",
+      "name": "トランザクション",
+      "title": "株主優待の実施に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261221500061.pdf"
+    },
+    {
+      "display_date": "2026-12-25",
+      "code": "5868",
+      "name": "ロココ",
+      "title": "株主優待制度の詳細決定に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261225503684.pdf"
+    },
+    {
+      "display_date": "2026-12-25",
+      "code": "456A",
+      "name": "Ｇ－ヒューマンメイド",
+      "title": "2027年1月期株主優待制度の内容に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261224503149.pdf"
+    },
     {
       "display_date": "2026-12-23",
       "code": "7477",
@@ -64,5 +113,5 @@
       "url": "https://www.release.tdnet.info/inbs/140120261221599956.pdf"
     }
   ],
-  "updatedAt": "2026-12-24T19:42:19+09:00"
+  "updatedAt": "2026-12-25T19:34:48+09:00"
 }
