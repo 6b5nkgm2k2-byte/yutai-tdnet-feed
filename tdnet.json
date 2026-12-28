@@ -1,12 +1,19 @@
 {
   "dates": [
+    "2026-12-28",
     "2026-12-27",
     "2026-12-26",
     "2026-12-25",
-    "2026-12-24",
-    "2026-12-23"
+    "2026-12-24"
   ],
   "entries": [
+    {
+      "display_date": "2026-12-28",
+      "code": "3646",
+      "name": "駅探",
+      "title": "株主優待制度の拡充に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261225503862.pdf"
+    },
     {
       "display_date": "2026-12-25",
       "code": "7044",
@@ -55,42 +62,7 @@
       "name": "Ｇ－ヒューマンメイド",
       "title": "2027年1月期株主優待制度の内容に関するお知らせ",
       "url": "https://www.release.tdnet.info/inbs/140120261224503149.pdf"
-    },
-    {
-      "display_date": "2026-12-23",
-      "code": "7477",
-      "name": "ムラキ",
-      "title": "設立70周年記念株主優待制度導入に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261223501522.pdf"
-    },
-    {
-      "display_date": "2026-12-23",
-      "code": "5590",
-      "name": "Ｇ－ネットスターズ",
-      "title": "株主優待品の内容決定に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261223501559.pdf"
-    },
-    {
-      "display_date": "2026-12-23",
-      "code": "9001",
-      "name": "東武",
-      "title": "「株主優待制度」の拡充に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261222500994.pdf"
-    },
-    {
-      "display_date": "2026-12-23",
-      "code": "9044",
-      "name": "ＮＡＮＫＡＩ",
-      "title": "株主優待制度の変更に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261223501246.pdf"
-    },
-    {
-      "display_date": "2026-12-23",
-      "code": "254A",
-      "name": "ＡＩフュージョンＣＧ",
-      "title": "株主優待制度の拡充（継続保有条件の撤廃）に関するお知らせ ～ 冷凍うなぎをご自宅へ、100株以上で年間１万円相当の優待券 ～",
-      "url": "https://www.release.tdnet.info/inbs/140120261222501156.pdf"
     }
   ],
-  "updatedAt": "2026-12-27T19:24:42+09:00"
+  "updatedAt": "2026-12-28T19:42:31+09:00"
 }
